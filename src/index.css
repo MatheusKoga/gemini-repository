@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --ih-font-body: "Plus Jakarta Sans", sans-serif;
+  --ih-font-display: "Plus Jakarta Sans", sans-serif;
+  --color-primary: #006d37;
+  --color-primary-hover: #00562b;
+}
+
+body {
+  font-family: var(--ih-font-body);
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+/* Custom scrollbars for dashboard comfort */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

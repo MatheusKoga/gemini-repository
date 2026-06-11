@@ -1,0 +1,6 @@
+{
+  "name": "InterHealth MVP",
+  "description": "Painel médico inteligente com geração de prontuário SOAP e sugestão assistiva de exames.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
